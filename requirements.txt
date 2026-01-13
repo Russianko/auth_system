@@ -1,0 +1,6 @@
+# Core
+Django>=4.2
+djangorestframework>=3.14
+
+# Optional: uncomment if you use .env files
+# python-dotenv>=1.0

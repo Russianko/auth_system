@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: vizitka_postgres
+    environment:
+      POSTGRES_DB: vizitka
+      POSTGRES_USER: vizitka_user
+      POSTGRES_PASSWORD: vizitka_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
